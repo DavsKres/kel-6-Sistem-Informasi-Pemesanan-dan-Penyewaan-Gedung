@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda - SewaGedung</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    /* warna tema kelompok: bg-navy, text-emas, dll */
+    @theme { --color-navy: #0f1f3d; --color-emas: #e2c57a; --color-gading: #f7f6f2; }
+  </style>
+</head>
+<body class="bg-gading text-slate-800 font-sans">
+  <div id="nav"></div>
+
+  <!-- Carousel -->
+  <div id="hero" class="relative">
+    <div class="slide relative h-[520px] ">
+      <img src="img/gedung1.jpg" alt="Ilustrasi gedung 1" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-linear-to-r from-navy/95 to-navy/30"></div>
+      <div class="relative max-w-6xl mx-auto px-12 h-full flex flex-col justify-center text-white">
+        <span class="text-emas font-semibold mb-3">Sewa gedung online</span>
+        <h2 class="text-4xl md:text-6xl font-bold font-serif max-w-2xl mb-4">Gedung impian untuk acara terbaik Anda</h2>
+        <p class="text-lg text-slate-200 mb-6 max-w-xl">Pilih gedung, cek biaya otomatis, dan pesan dalam hitungan menit.</p>
+        <div><a href="pesan.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Pesan Sekarang</a></div>
+      </div>
+    </div>
+    <div class="slide relative h-[520px] hidden">
+      <img src="img/gedung2.jpg" alt="Ilustrasi gedung 2" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-linear-to-r from-navy/95 to-navy/30"></div>
+      <div class="relative max-w-6xl mx-auto px-12 h-full flex flex-col justify-center text-white">
+        <span class="text-emas font-semibold mb-3">Pernikahan · Seminar · Wisuda</span>
+        <h2 class="text-4xl md:text-6xl font-bold font-serif max-w-2xl mb-4">Ruang luas, fasilitas lengkap</h2>
+        <p class="text-lg text-slate-200 mb-6 max-w-xl">Dari acara keluarga sampai pertemuan besar.</p>
+        <div><a href="promosi.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Lihat Promo</a></div>
+      </div>
+    </div>
+    <div class="slide relative h-[520px] hidden">
+      <img src="img/gedung3.jpg" alt="Ilustrasi gedung 3" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-linear-to-r from-navy/95 to-navy/30"></div>
+      <div class="relative max-w-6xl mx-auto px-12 h-full flex flex-col justify-center text-white">
+        <span class="text-emas font-semibold mb-3">Jadwal transparan</span>
+        <h2 class="text-4xl md:text-6xl font-bold font-serif max-w-2xl mb-4">Cek jadwal tanpa bolak-balik tanya</h2>
+        <p class="text-lg text-slate-200 mb-6 max-w-xl">Sistem otomatis menolak tanggal yang sudah dipesan.</p>
+        <div><a href="pesan.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Mulai Pesan</a></div>
+      </div>
+    </div>
+    <div class="slide relative h-[520px] hidden">
+      <img src="img/gedung4.jpg" alt="Ilustrasi gedung 4" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-linear-to-r from-navy/95 to-navy/30"></div>
+      <div class="relative max-w-6xl mx-auto px-12 h-full flex flex-col justify-center text-white">
+        <span class="text-emas font-semibold mb-3">Biaya jelas</span>
+        <h2 class="text-4xl md:text-6xl font-bold font-serif max-w-2xl mb-4">Total biaya langsung terhitung</h2>
+        <p class="text-lg text-slate-200 mb-6 max-w-xl">Harga per hari dikali lama sewa.</p>
+        <div><a href="login.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Masuk / Daftar</a></div>
+      </div>
+    </div>
+    <button id="prev" aria-label="Sebelumnya" class="absolute left-2 top-1/2 -translate-y-1/2 cursor-pointer rounded-full bg-black/40 px-3 py-1 text-2xl text-white">&#8249;</button>
+    <button id="next" aria-label="Berikutnya" class="absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer rounded-full bg-black/40 px-3 py-1 text-2xl text-white">&#8250;</button>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-4 pt-10">
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden p-6"><h3 class="text-lg font-bold mb-2">Cari gedung mudah</h3><p class="text-slate-500">Lihat kapasitas, alamat, dan harga semua gedung.</p></div>
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden p-6"><h3 class="text-lg font-bold mb-2">Biaya otomatis</h3><p class="text-slate-500">Pilih tanggal, total sewa langsung dihitung.</p></div>
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden p-6"><h3 class="text-lg font-bold mb-2">Anti bentrok jadwal</h3><p class="text-slate-500">Tanggal yang sudah terisi tidak bisa dipesan dua kali.</p></div>
+      </div>
+    <h2 id="gedung" class="text-3xl font-bold font-serif mt-12 mb-6">Gedung pilihan</h2>
+    <div class="grid gap-6 md:grid-cols-3" id="daftarGedung"></div>
+    <section class="rounded-2xl bg-navy text-white text-center p-10 mt-12">
+      <h2 class="text-3xl font-bold font-serif mb-4">Siap menggelar acara?</h2>
+      <a href="pesan.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Pesan Sekarang</a>
+    </section>
+  </main>
+  <footer class="bg-navy text-emas text-center py-4 mt-12">&copy; 2026 Kelompok 6 · SewaGedung</footer>
+  <script src="js/app.js"></script>
+  <script src="js/nav-tw.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
