@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promo - SewaGedung</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    /* warna tema kelompok: bg-navy, text-emas, dll */
+    @theme { --color-navy: #0f1f3d; --color-emas: #e2c57a; --color-gading: #f7f6f2; }
+  </style>
+</head>
+<body class="bg-gading text-slate-800 font-sans">
+  <div id="nav"></div>
+
+  <header class="bg-navy text-white border-b-4 border-emas py-12 mb-8">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-3xl md:text-5xl font-bold font-serif mb-2">Promo sewa gedung</h1>
+      <p class="text-slate-300 text-lg">Foto, video, dan penawaran dari kami.</p>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4">
+    <!-- Video dan teks penawaran -->
+    <div class="grid gap-6 lg:grid-cols-5">
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden lg:col-span-3">
+        <video controls preload="metadata" poster="img/gedung4.jpg" class="w-full aspect-video">
+          <source src="video/promo.mp4" type="video/mp4">
+          Browser Anda tidak mendukung video.
+        </video>
+        <p class="p-3 text-sm text-slate-500">Video promosi gedung</p>
+      </div>
+      <div class="lg:col-span-2 rounded-2xl bg-navy text-white p-8 flex flex-col justify-center">
+        <span class="text-emas font-semibold mb-2">PROMO</span>
+        <h2 class="text-3xl font-bold font-serif mb-3">Sewa gedung mulai Rp 2.500.000 per hari</h2>
+        <p class="text-slate-300 mb-4">Pesan online, total biaya langsung terhitung sebelum dikirim.</p>
+        <ul class="list-disc list-inside mb-6">
+          <li>AC dan panggung</li>
+          <li>Toilet</li>
+          <li>Area parkir</li>
+        </ul>
+        <div><a href="pesan.html" class="inline-block rounded-lg bg-emas px-5 py-3 font-semibold text-navy hover:opacity-90">Pesan Sekarang</a></div>
+      </div>
+    </div>
+
+    <h2 class="text-3xl font-bold font-serif mt-12 mb-6">Paket untuk setiap acara</h2>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden transition hover:-translate-y-1">
+        <img src="img/gedung1.jpg" alt="Paket Pernikahan" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold mb-1">Paket Pernikahan</h3>
+          <p class="text-slate-500 mb-4">Ballroom luas, panggung, dan area tamu yang nyaman.</p>
+          <a href="pesan.html" class="inline-block rounded-lg border border-navy px-4 py-2 text-sm font-semibold text-navy hover:bg-navy hover:text-white">Pesan paket</a>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden transition hover:-translate-y-1">
+        <img src="img/gedung2.jpg" alt="Paket Seminar dan Rapat" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold mb-1">Paket Seminar dan Rapat</h3>
+          <p class="text-slate-500 mb-4">Aula dengan layout fleksibel, cocok untuk pertemuan.</p>
+          <a href="pesan.html" class="inline-block rounded-lg border border-navy px-4 py-2 text-sm font-semibold text-navy hover:bg-navy hover:text-white">Pesan paket</a>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-white shadow-lg overflow-hidden transition hover:-translate-y-1">
+        <img src="img/gedung3.jpg" alt="Paket Wisuda dan Reuni" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold mb-1">Paket Wisuda dan Reuni</h3>
+          <p class="text-slate-500 mb-4">Gedung dengan parkir luas untuk acara komunitas.</p>
+          <a href="pesan.html" class="inline-block rounded-lg border border-navy px-4 py-2 text-sm font-semibold text-navy hover:bg-navy hover:text-white">Pesan paket</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="text-3xl font-bold font-serif mt-12 mb-6">Galeri</h2>
+    <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+      <img src="img/gedung1.jpg" alt="Ilustrasi gedung 1" class="h-40 w-full rounded-2xl object-cover">
+      <img src="img/gedung2.jpg" alt="Ilustrasi gedung 2" class="h-40 w-full rounded-2xl object-cover">
+      <img src="img/gedung3.jpg" alt="Ilustrasi gedung 3" class="h-40 w-full rounded-2xl object-cover">
+      <img src="img/gedung4.jpg" alt="Ilustrasi gedung 4" class="h-40 w-full rounded-2xl object-cover">
+    </div>
+  </main>
+
+  <footer class="bg-navy text-emas text-center py-4 mt-12">&copy; 2026 Kelompok 6 · SewaGedung</footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/nav-tw.js"></script>
+  <script src="js/promosi.js"></script>
+</body>
+</html>
