@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk - SewaGedung</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    /* warna tema kelompok: bg-navy, text-emas, dll */
+    @theme { --color-navy: #0f1f3d; --color-emas: #e2c57a; --color-gading: #f7f6f2; }
+  </style>
+</head>
+<body class="bg-gading text-slate-800 font-sans">
+  <div class="grid min-h-screen lg:grid-cols-2">
+    <div class="hidden lg:flex flex-col justify-between bg-navy p-12 text-white border-r-4 border-emas">
+      <a href="index.html" class="text-2xl font-bold font-serif text-emas">SewaGedung</a>
+      <div><h1 class="text-5xl font-bold font-serif mb-4">Pesan gedung<br>tanpa ribet.</h1><p class="text-slate-300 text-lg">Masuk untuk memesan gedung dan melihat pesanan Anda.</p></div>
+      <p class="text-sm text-slate-400">&copy; Kelompok 6</p>
+    </div>
+    <div class="flex items-center justify-center p-6">
+      <div class="w-full max-w-sm">
+        <div class="mb-6 grid grid-cols-2 gap-1 rounded-full bg-white p-1 shadow">
+          <button type="button" id="btnMasuk" class="cursor-pointer rounded-full py-2 bg-navy text-white">Masuk</button>
+          <button type="button" id="btnDaftar" class="cursor-pointer rounded-full py-2">Daftar</button>
+        </div>
+        <div id="tabMasuk">
+          <h2 class="text-2xl font-bold font-serif mb-4">Selamat datang</h2>
+          <div id="pesanMasuk" role="alert" class="hidden mb-4 rounded-lg bg-red-100 p-3 text-red-800"></div>
+          <form id="formMasuk">
+          <label class="block font-semibold">Username<input id="mUser" autocomplete="username" required class="mt-1 mb-4 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-normal"></label>
+          <label class="block font-semibold">Password<input id="mPass" type="password" autocomplete="current-password" required class="mt-1 mb-4 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-normal"></label>
+          <button class="w-full cursor-pointer rounded-lg bg-navy py-3 font-semibold text-white">Masuk</button>
+          </form>
+          <p class="mt-4 text-center text-sm text-slate-500">Akun demo: <b>user</b> / <b>1234</b><br>Admin: <b>admin</b> / <b>admin123</b></p>
+        </div>
+        <div id="tabDaftar" class="hidden">
+          <h2 class="text-2xl font-bold font-serif mb-4">Buat akun</h2>
+          <div id="pesanDaftar" role="alert" class="hidden mb-4 rounded-lg bg-red-100 p-3 text-red-800"></div>
+          <form id="formDaftar">
+          <label class="block font-semibold">Nama lengkap<input id="dNama"  required class="mt-1 mb-4 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-normal"></label>
+          <label class="block font-semibold">Username<input id="dUser" minlength="3" required class="mt-1 mb-4 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-normal"></label>
+          <label class="block font-semibold">Password<input id="dPass" type="password" minlength="4" required class="mt-1 mb-4 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-normal"></label>
+          <button class="w-full cursor-pointer rounded-lg bg-navy py-3 font-semibold text-white">Daftar dan Masuk</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
