@@ -1,2 +1,2 @@
-# kel-6-Sistem-Informasi-Pemesanan-dan-Penyewaan-GedungSistem-Informasi-Pemesanan-dan-Penyewaan-Gedung
-Sistem informasi berbasis web untuk pemesanan dan penyewaan gedung: cek ketersediaan jadwal, booking online, pembayaran, dan pengelolaan data penyewaan. Proyek Kelompok 6.
+<img width="345" height="263" alt="WhatsApp Image 2026-12-30 at 20 46 21" src="https://github.com/user-attachments/assets/841af7a3-1d40-4001-b16c-e0c67243bc09" /># kel-6-Sistem-Informasi-Pemesanan-dan-Penyewaan-GedungSistem-Informasi-Pemesanan-dan-Penyewaan-Gedung
+Sistem Pemesanan & Penyewaan Gedung (Kelompok 6). Dua peran: User dapat melihat promo, memesan gedung, dan mengecek pesanan. Admin mengelola data gedung, pelanggan, dan pemesanan. Dibuat dengan HTML, CSS, JavaScript, Tailwind, dan AdminLTE.
