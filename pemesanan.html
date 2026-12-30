@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Pemesanan - Admin SewaGedung</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- AdminLTE (sudah termasuk CSS Bootstrap 5) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@4.0.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
+<div class="app-wrapper">
+  <nav class="app-header navbar navbar-expand bg-body" id="topbar"></nav>
+  <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark" id="sidebar"></aside>
+  <main class="app-main">
+    <div class="app-content-header"><div class="container-fluid d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div><h1 class="h3 mb-0">Data Pemesanan</h1></div><button id="btnTambah" class="btn btn-primary px-4"><i class="bi bi-plus-lg me-1"></i>Tambah pemesanan</button>
+    </div></div>
+    <div class="app-content"><div class="container-fluid">
+    <div class="card p-4">
+      <div class="mb-3">
+        <label for="cari" class="visually-hidden">Cari pemesanan</label>
+        <div class="input-group">
+          <span class="input-group-text bg-white border-end-0 rounded-start-4"><i class="bi bi-search"></i></span>
+          <input id="cari" type="search" class="form-control border-start-0" placeholder="Cari nama pelanggan, gedung, atau status">
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table align-middle mb-0">
+          <thead><tr><th>No</th><th>Pelanggan</th><th>Gedung</th><th>Tanggal sewa</th><th>Total biaya</th><th>Status</th><th class="text-end">Aksi</th></tr></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div class="small text-secondary mt-3" id="info"></div>
+    </div>
+  </div></div>
+  </main>
+  <footer class="app-footer">&copy; 2026 Kelompok 6 · SewaGedung</footer>
+</div>
+
+  <div class="modal fade" id="modalForm" tabindex="-1" aria-labelledby="judulModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <form id="form" class="modal-content" novalidate>
+        <div class="modal-header border-0 pb-0"><h2 class="modal-title h5 fw-bold" id="judulModal"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><label for="f-pel" class="form-label fw-semibold">Pelanggan</label><select id="f-pel" name="pelangganId" class="form-select" required></select><div class="invalid-feedback">Pilih pelanggan.</div></div>
+            <div class="col-md-6"><label for="f-ged" class="form-label fw-semibold">Gedung</label><select id="f-ged" name="gedungId" class="form-select" required></select><div class="invalid-feedback">Pilih gedung.</div></div>
+            <div class="col-md-4"><label for="f-mulai" class="form-label fw-semibold">Tanggal mulai</label><input id="f-mulai" name="tglMulai" type="date" class="form-control" required><div class="invalid-feedback">Wajib diisi.</div></div>
+            <div class="col-md-4"><label for="f-selesai" class="form-label fw-semibold">Tanggal selesai</label><input id="f-selesai" name="tglSelesai" type="date" class="form-control" required><div class="invalid-feedback">Wajib diisi.</div></div>
+            <div class="col-md-4"><label for="f-status" class="form-label fw-semibold">Status</label>
+              <select id="f-status" name="status" class="form-select" required>
+                <option>Menunggu</option><option>Dikonfirmasi</option><option>Selesai</option><option>Dibatalkan</option>
+              </select></div>
+            <div class="col-12"><label for="f-total" class="form-label fw-semibold">Total biaya (otomatis)</label><input id="f-total" name="total" type="number" class="form-control" readonly></div>
+          </div>
+        </div>
+        <div class="modal-footer border-0 pt-0"><button type="button" class="btn btn-light px-4" data-bs-dismiss="modal">Batal</button><button class="btn btn-primary px-4">Simpan</button></div>
+      </form>
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@4.0.0/dist/js/adminlte.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/nav-admin.js"></script>
+<script src="js/pemesanan.js"></script>
+</body>
+</html>
